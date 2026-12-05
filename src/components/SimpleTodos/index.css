@@ -1,0 +1,28 @@
+/* Write your CSS here */
+.simple-todos-container {
+  min-height: 100vh;
+  background-color: #ffc2a0;
+  padding: 50px 20px;
+  font-family: 'Roboto', sans-serif;
+}
+
+.todos-card {
+  background-color: #ffffff;
+  max-width: 900px;
+  margin: auto;
+  padding: 40px;
+  border-radius: 15px;
+}
+
+.heading {
+  color: #ff8542;
+  text-align: center;
+  font-size: 40px;
+  margin-bottom: 40px;
+}
+
+.todos-list {
+  list-style-type: none;
+  padding: 0;
+  margin: 0;
+}
